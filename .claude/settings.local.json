@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(brew install *)",
+      "Bash(xcodegen generate *)",
+      "Bash(xcodebuild -project /Users/fengzhang/Downloads/code/projects/forklift/ForkLift.xcodeproj -scheme ForkLift -configuration Debug build)",
+      "Bash(xcode-select -p)",
+      "Read(//Applications/**)",
+      "Bash(mdfind \"kMDItemCFBundleIdentifier == 'com.apple.dt.Xcode'\")",
+      "Bash(/Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project /Users/fengzhang/Downloads/code/projects/forklift/ForkLift.xcodeproj -scheme ForkLift -configuration Debug build)",
+      "Bash(sudo xcodebuild *)",
+      "Bash(sudo *)",
+      "Bash(DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project /Users/fengzhang/Downloads/code/projects/forklift/ForkLift.xcodeproj -scheme ForkLift -configuration Debug build)",
+      "Bash(xcodebuild -version)",
+      "Bash(xcodebuild -showsdks)",
+      "Bash(/Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild *)",
+      "Bash(open -a /Applications/Xcode.app --args -allowProvisioningAutomaticSigning)",
+      "Bash(swift package *)",
+      "Bash(xcrun *)",
+      "Bash(swift --version)",
+      "Bash(plutil -p ~/Library/Preferences/com.apple.dt.Xcode.plist)",
+      "Bash(plutil -insert IDELastGMLicenseAgreedTo -string \"EA1990\" ~/Library/Preferences/com.apple.dt.Xcode.plist)",
+      "Bash(plutil -insert IDELastPTRLicenseAgreedTo -string \"EA1990\" ~/Library/Preferences/com.apple.dt.Xcode.plist)",
+      "Bash(plutil -insert IDEXcodeVersionForAgreedToGMLicense -string \"26.4.1\" ~/Library/Preferences/com.apple.dt.Xcode.plist)",
+      "Bash(plutil -insert IDEXcodeVersionForAgreedToPTRLicense -string \"26.4.1\" ~/Library/Preferences/com.apple.dt.Xcode.plist)"
+    ]
+  }
+}
